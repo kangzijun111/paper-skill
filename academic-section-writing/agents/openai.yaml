@@ -1,0 +1,4 @@
+interface:
+  display_name: "学术论文摘要、引言与结论写作"
+  short_description: "依据研究证据撰写或修改摘要、引言和结论，检查结构衔接与问题回应"
+  default_prompt: "请使用 $academic-section-writing，根据我提供的选题或论文，按六点摘要、四层引言和三点结论结构撰写或修改指定章节。"
